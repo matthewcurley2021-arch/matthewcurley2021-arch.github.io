@@ -1,0 +1,291 @@
+/* Tiny vanilla language switcher for yeyegogo.app — EN / ES / FR / AR (+ RTL). No dependencies. */
+(function () {
+  "use strict";
+  var LANGS = ["en", "es", "fr", "ar"];
+  var KEY = "yygg-lang";
+  var app = window.YYGG_APP || {};
+
+  var T = {
+    en: {
+      title: "YéYéGoGo — a gentle walk-jog companion",
+      desc: "Walk and jog at your own pace — zero speed, calorie, or streak guilt. A cozy, offline-first companion with 858 outfits from 155+ countries, storybook cities, souvenirs and a world map to explore.",
+      navWorld: "World", navModes: "Modes", navWardrobe: "Wardrobe", navPrivacy: "Privacy",
+      eyebrow: "Gentle walk-jog companion",
+      h1a: "Walk and jog at your own pace", h1b: "zero speed, calorie, or streak guilt.",
+      sub: "A warm little buddy cheers you on for every session you show up for. No leaderboards, no pressure — just your pace, your day.",
+      badgeApple: "App Store", badgeGoogle: "Google Play", badgeAppleSmall: "Download on the", badgeGoogleSmall: "Get it on", soon: "Coming Soon",
+      modesTitle: "Four ways to start — all at your pace",
+      modesSub: "Switch anytime. Nothing here locks you in.",
+      freeTag: "Free forever", plusTag: "In YéYéGoGo+",
+      trial: "21 days free to try everything", trialSub: "all four modes, the Buddy Wardrobe and every world feature — no payment details needed.",
+      wTitle: "A global buddy wardrobe — 858 outfits",
+      wSub: "Dress up your buddy in cozy traditional looks from 155+ countries and cultures. Equip one for every walk.",
+      wNote: "…and hundreds more, from every region of the world.",
+      st1n: "858",
+      st1l: "illustrated outfits",
+      st2n: "155+",
+      st2l: "countries & cultures",
+      st3n: "155+",
+      st3l: "cities & villages",
+      st4n: "6",
+      st4l: "Grand Tours",
+      celTitle: "10 dressed-up celebration scenes",
+      celBody: "Finish a walk and your buddy takes center stage in the outfit you picked, surrounded by cheering friends in one of 10 storybook celebration scenes. Share a 3×3 World Collage of your looks, too.",
+      celAlt: "Four storybook celebration scenes with a buddy in a kimono, a Mexican dress, Ghanaian kente and a Moroccan caftan",
+      worldTitle: "A whole world to walk through",
+      worldSub: "Every walk can take you somewhere new. Wear an outfit and your buddy visits its country, with scenery, stamps and souvenirs to keep. No streaks, no pressure — nothing is ever taken away.",
+      c1T: "Real cities & villages",
+      c1B: "Walk past storybook landmarks in Kyoto, Chefchaouen, Hallstatt, Cusco and 150+ more cities and villages. A scenic postcard sits behind your buddy on every walk.",
+      c2T: "World Map & Passport",
+      c2B: "Countries light up on a cozy illustrated atlas as you visit them. Collect passport stamps, read cultural notes, Spin the Globe for a surprise look, and enjoy 20+ cultural holiday spotlights and a My Roots shelf.",
+      c3T: "Souvenir Shelf",
+      c3B: "Every country you visit adds a traditional keepsake to your shelf: a Kyoto Daruma doll, a Moroccan brass teapot, a Peruvian woven llama. Each one comes with a short story about what it is and where it comes from.",
+      c4T: "Collector’s Room & Garden Patio",
+      c4B: "Fill your shelf with 42 walks to unlock a storybook Living Room with seasonal window views for carpets, tapestries and lamps. At 85 walks a Sunlit Garden Patio opens for fountains, lanterns and more.",
+      c5T: "6 themed Grand Tours",
+      c5B: "Walk five-stop journeys at your own pace: The Silk Road, Mediterranean Sun, Pacific Islands, Flavors of the Americas, Alpine & Nordic Trails and Heart of Africa. Finish one to earn a vintage storybook poster.",
+      c6T: "Walking Postcards",
+      c6B: "Send a vintage airmail postcard from your walk to friends and family, with your dressed-up buddy, the city’s scenery, a postmark and a warm note. No pace or calorie bragging, ever.",
+      c1Alt: "Storybook illustration of Kyoto with a pagoda, lanterns and cherry blossoms",
+      c2Alt: "Illustrated world map with glowing heart pins and a dashed travel trail",
+      c3Alt: "A wooden shelf of traditional souvenirs: a Daruma doll, brass teapot, woven llama, Delft windmill, evil-eye charm and Dala horse",
+      c4Alt: "A cozy storybook living room with a carpet and lamps beside a sunlit garden patio with a mosaic fountain",
+      c5Alt: "Three vintage storybook tour posters: Pacific Islands, Mediterranean Sun and The Silk Road",
+      c6Alt: "A vintage airmail postcard from Kyoto with a dressed-up buddy, a stamp and a postmark",
+      worldNote: "Everything is open during your 21 free days. After that you can still browse it all; wearing outfits and the world features that come with them are part of YéYéGoGo+, and everything you’ve already collected stays yours.",
+      pTitle: "Our privacy-first promise",
+      p1: "Offline-first", p1s: "Works without a connection; your data stays on your device.",
+      p2: "No account required", p2s: "No sign-up, email, or password — ever.",
+      p3: "No ads", p3s: "Zero advertising, zero distractions.",
+      p4: "No tracking", p4s: "We never track you or sell your data.",
+      pLink: "Read our full Privacy Policy",
+      fPrivacy: "Privacy Policy", fTerms: "Terms of Use", fSupport: "Support", rights: "Made with care for gentle walkers & joggers."
+    },
+    es: {
+      title: "YéYéGoGo — un compañero suave para caminar y trotar",
+      desc: "Camina y trota a tu ritmo: cero culpa por velocidad, calorías o rachas. Un compañero acogedor, sin conexión, con 858 atuendos de más de 155 países, ciudades de cuento, recuerdos y un mapa del mundo por explorar.",
+      navWorld: "Mundo", navModes: "Modos", navWardrobe: "Armario", navPrivacy: "Privacidad",
+      eyebrow: "Compañero suave para caminar y trotar",
+      h1a: "Camina y trota a tu ritmo", h1b: "cero culpa por velocidad, calorías o rachas.",
+      sub: "Un pequeño compañero te anima en cada sesión a la que te presentas. Sin clasificaciones, sin presión: tu ritmo, tu día.",
+      badgeApple: "App Store", badgeGoogle: "Google Play", badgeAppleSmall: "Descárgala en", badgeGoogleSmall: "Disponible en", soon: "Próximamente",
+      modesTitle: "Cuatro formas de empezar, todas a tu ritmo",
+      modesSub: "Cambia cuando quieras. Nada te ata.",
+      freeTag: "Gratis para siempre", plusTag: "En YéYéGoGo+",
+      trial: "21 días gratis para probarlo todo", trialSub: "los cuatro modos, el Armario del compañero y todas las funciones del mundo, sin datos de pago.",
+      wTitle: "Un armario global para tu compañero: 858 atuendos",
+      wSub: "Viste a tu compañero con atuendos tradicionales de más de 155 países y culturas. Elige uno para cada caminata.",
+      wNote: "…y cientos más, de todas las regiones del mundo.",
+      st1n: "858",
+      st1l: "atuendos ilustrados",
+      st2n: "155+",
+      st2l: "países y culturas",
+      st3n: "155+",
+      st3l: "ciudades y pueblos",
+      st4n: "6",
+      st4l: "Grandes Viajes",
+      celTitle: "10 escenas de celebración con tu compañero bien vestido",
+      celBody: "Al terminar una caminata, tu compañero luce el atuendo que elegiste en el centro de la escena, rodeado de amigos que lo animan, en una de 10 escenas de celebración de cuento. También puedes compartir un Collage del mundo de 3×3 con tus looks.",
+      celAlt: "Cuatro escenas de celebración de cuento con un compañero en kimono, vestido mexicano, kente de Ghana y caftán marroquí",
+      worldTitle: "Un mundo entero por recorrer",
+      worldSub: "Cada caminata puede llevarte a un lugar nuevo. Ponte un atuendo y tu compañero visita su país, con paisajes, sellos y recuerdos para guardar. Sin rachas ni presión: nunca se quita nada.",
+      c1T: "Ciudades y pueblos reales",
+      c1B: "Pasea junto a monumentos de cuento en Kioto, Chefchaouen, Hallstatt, Cusco y más de 150 ciudades y pueblos. Una postal ilustrada acompaña a tu compañero en cada caminata.",
+      c2T: "Mapa y pasaporte del mundo",
+      c2B: "Los países se iluminan en un acogedor atlas ilustrado a medida que los visitas. Reúne sellos del pasaporte, lee notas culturales, gira el globo para un look sorpresa y disfruta de más de 20 festividades culturales y de tu estante Mis raíces.",
+      c3T: "Estante de recuerdos",
+      c3B: "Cada país que visitas suma un recuerdo tradicional a tu estante: un muñeco Daruma de Kioto, una tetera de latón marroquí, una llama tejida peruana. Cada uno viene con una breve historia de qué es y de dónde viene.",
+      c4T: "Sala del coleccionista y patio jardín",
+      c4B: "Llena tu estante con 42 caminatas y desbloquea una sala de cuento con vistas de temporada para alfombras, tapices y lámparas. Con 85 caminatas se abre un patio jardín soleado para fuentes, faroles y más.",
+      c5T: "6 Grandes Viajes temáticos",
+      c5B: "Recorre rutas de cinco paradas a tu ritmo: La Ruta de la Seda, Sol del Mediterráneo, Islas del Pacífico, Sabores de las Américas, Senderos alpinos y nórdicos y Corazón de África. Al terminar una, ganas un póster vintage de cuento.",
+      c6T: "Postales de paseo",
+      c6B: "Envía a tus amistades y familia una postal aérea vintage de tu caminata, con tu compañero vestido, el paisaje de la ciudad, un matasellos y una nota cariñosa. Sin presumir de ritmo ni calorías.",
+      c1Alt: "Ilustración de cuento de Kioto con una pagoda, faroles y cerezos en flor",
+      c2Alt: "Mapa del mundo ilustrado con pines de corazón brillantes y una ruta de viaje punteada",
+      c3Alt: "Un estante de madera con recuerdos tradicionales: un muñeco Daruma, una tetera de latón, una llama tejida, un molino de Delft, un amuleto contra el mal de ojo y un caballito Dala",
+      c4Alt: "Una acogedora sala de cuento con alfombra y lámparas junto a un patio jardín soleado con una fuente de mosaico",
+      c5Alt: "Tres pósteres vintage de viajes de cuento: Islas del Pacífico, Sol del Mediterráneo y La Ruta de la Seda",
+      c6Alt: "Una postal aérea vintage de Kioto con un compañero vestido, un sello y un matasellos",
+      worldNote: "Todo está abierto durante tus 21 días gratis. Después puedes seguir explorándolo todo; ponerte atuendos y las funciones del mundo que vienen con ellos forman parte de YéYéGoGo+, y todo lo que ya reuniste sigue siendo tuyo.",
+      pTitle: "Nuestra promesa de privacidad",
+      p1: "Primero sin conexión", p1s: "Funciona sin internet; tus datos se quedan en tu dispositivo.",
+      p2: "Sin cuenta", p2s: "Sin registro, correo ni contraseña, nunca.",
+      p3: "Sin anuncios", p3s: "Cero publicidad, cero distracciones.",
+      p4: "Sin rastreo", p4s: "Nunca te rastreamos ni vendemos tus datos.",
+      pLink: "Lee nuestra Política de privacidad completa",
+      fPrivacy: "Política de privacidad", fTerms: "Términos de uso", fSupport: "Soporte", rights: "Hecho con cariño para quienes caminan y trotan con calma."
+    },
+    fr: {
+      title: "YéYéGoGo — un compagnon tout doux pour marcher et courir",
+      desc: "Marche et cours à ton rythme : zéro culpabilité de vitesse, de calories ou de série. Un compagnon chaleureux, hors ligne, avec 858 tenues de plus de 155 pays, des villes de conte, des souvenirs et une carte du monde à explorer.",
+      navWorld: "Monde", navModes: "Modes", navWardrobe: "Garde-robe", navPrivacy: "Confidentialité",
+      eyebrow: "Compagnon doux de marche-jogging",
+      h1a: "Marche et cours à ton rythme", h1b: "zéro culpabilité de vitesse, de calories ou de série.",
+      sub: "Un adorable copain t’encourage à chaque séance où tu es là. Pas de classement, pas de pression : ton rythme, ta journée.",
+      badgeApple: "App Store", badgeGoogle: "Google Play", badgeAppleSmall: "Télécharger dans l’", badgeGoogleSmall: "Disponible sur", soon: "Bientôt",
+      modesTitle: "Quatre façons de commencer, toutes à ton rythme",
+      modesSub: "Change quand tu veux. Rien ne t’enferme.",
+      freeTag: "Gratuit pour toujours", plusTag: "Dans YéYéGoGo+",
+      trial: "21 jours gratuits pour tout essayer", trialSub: "les quatre modes, la Garde-robe du copain et toutes les fonctions du monde, sans coordonnées de paiement.",
+      wTitle: "Une garde-robe mondiale pour ton copain : 858 tenues",
+      wSub: "Habille ton copain avec des tenues traditionnelles de plus de 155 pays et cultures. Choisis-en une pour chaque marche.",
+      wNote: "…et des centaines d’autres, de toutes les régions du monde.",
+      st1n: "858",
+      st1l: "tenues illustrées",
+      st2n: "155+",
+      st2l: "pays et cultures",
+      st3n: "155+",
+      st3l: "villes et villages",
+      st4n: "6",
+      st4l: "Grands Voyages",
+      celTitle: "10 scènes de fête en tenue",
+      celBody: "À la fin d’une marche, ton copain prend la vedette dans la tenue que tu as choisie, entouré d’amis qui l’acclament, dans l’une des 10 scènes de fête façon livre d’images. Partage aussi un Collage du monde 3×3 de tes looks.",
+      celAlt: "Quatre scènes de fête façon livre d’images avec un copain en kimono, en robe mexicaine, en kente ghanéen et en caftan marocain",
+      worldTitle: "Un monde entier à parcourir",
+      worldSub: "Chaque marche peut t’emmener ailleurs. Enfile une tenue et ton copain visite son pays, avec décors, tampons et souvenirs à garder. Pas de série, pas de pression : rien n’est jamais retiré.",
+      c1T: "De vraies villes et de vrais villages",
+      c1B: "Passe devant des monuments de conte à Kyoto, Chefchaouen, Hallstatt, Cusco et plus de 150 autres villes et villages. Une carte postale illustrée accompagne ton copain à chaque marche.",
+      c2T: "Carte et passeport du monde",
+      c2B: "Les pays s’illuminent sur un atlas illustré et douillet au fil de tes visites. Collectionne les tampons du passeport, lis des notes culturelles, fais tourner le globe pour une tenue surprise, et profite de plus de 20 fêtes culturelles et d’une étagère Mes racines.",
+      c3T: "Étagère à souvenirs",
+      c3B: "Chaque pays visité ajoute un souvenir traditionnel à ton étagère : une poupée Daruma de Kyoto, une théière en laiton marocaine, un lama tissé péruvien. Chacun s’accompagne d’une courte histoire sur ce qu’il est et d’où il vient.",
+      c4T: "Salon du collectionneur et patio jardin",
+      c4B: "Remplis ton étagère en 42 marches pour débloquer un salon de conte avec des vues de saison pour tapis, tapisseries et lampes. À 85 marches, un patio jardin ensoleillé s’ouvre pour fontaines, lanternes et plus encore.",
+      c5T: "6 Grands Voyages thématiques",
+      c5B: "Parcours des itinéraires de cinq étapes à ton rythme : La Route de la soie, Soleil de Méditerranée, Îles du Pacifique, Saveurs des Amériques, Sentiers alpins et nordiques et Cœur de l’Afrique. Termine-en un pour gagner une affiche vintage.",
+      c6T: "Cartes postales de marche",
+      c6B: "Envoie à tes proches une carte postale vintage de ta marche, avec ton copain habillé, le décor de la ville, un cachet de la poste et un mot chaleureux. Jamais de vantardise sur l’allure ou les calories.",
+      c1Alt: "Illustration de conte de Kyoto avec une pagode, des lanternes et des cerisiers en fleurs",
+      c2Alt: "Carte du monde illustrée avec des épingles en cœur lumineuses et un trajet en pointillés",
+      c3Alt: "Une étagère en bois de souvenirs traditionnels : une poupée Daruma, une théière en laiton, un lama tissé, un moulin de Delft, un porte-bonheur contre le mauvais œil et un cheval Dala",
+      c4Alt: "Un salon de conte douillet avec tapis et lampes à côté d’un patio jardin ensoleillé avec une fontaine en mosaïque",
+      c5Alt: "Trois affiches vintage de voyages : Îles du Pacifique, Soleil de Méditerranée et La Route de la soie",
+      c6Alt: "Une carte postale vintage de Kyoto avec un copain habillé, un timbre et un cachet de la poste",
+      worldNote: "Tout est ouvert pendant tes 21 jours gratuits. Ensuite, tu peux toujours tout parcourir ; porter les tenues et les fonctions du monde qui vont avec fait partie de YéYéGoGo+, et tout ce que tu as déjà collecté reste à toi.",
+      pTitle: "Notre promesse de confidentialité",
+      p1: "Hors ligne d’abord", p1s: "Fonctionne sans connexion ; tes données restent sur ton appareil.",
+      p2: "Aucun compte requis", p2s: "Ni inscription, ni e-mail, ni mot de passe — jamais.",
+      p3: "Aucune publicité", p3s: "Zéro pub, zéro distraction.",
+      p4: "Aucun suivi", p4s: "Nous ne te suivons pas et ne vendons jamais tes données.",
+      pLink: "Lire notre Politique de confidentialité complète",
+      fPrivacy: "Politique de confidentialité", fTerms: "Conditions d’utilisation", fSupport: "Assistance", rights: "Fait avec soin pour les marcheurs et joggeurs tout en douceur."
+    },
+    ar: {
+      title: "YéYéGoGo — رفيق لطيف للمشي والهرولة",
+      desc: "امشِ وهرول بوتيرتك — دون شعور بالذنب بسبب السرعة أو السعرات أو السلاسل. رفيق دافئ يعمل دون إنترنت مع ٨٥٨ إطلالة من أكثر من ١٥٥ بلدًا، ومدن من عالم الحكايات، وتذكارات، وخريطة عالم لتستكشفها.",
+      navWorld: "العالم", navModes: "الأوضاع", navWardrobe: "الخزانة", navPrivacy: "الخصوصية",
+      eyebrow: "رفيق لطيف للمشي والهرولة",
+      h1a: "امشِ وهرول بوتيرتك", h1b: "دون شعور بالذنب بسبب السرعة أو السعرات أو السلاسل.",
+      sub: "رفيق صغير دافئ يشجّعك في كل حصة تحضرها. بلا قوائم ترتيب وبلا ضغط — وتيرتك أنت ويومك أنت.",
+      badgeApple: "App Store", badgeGoogle: "Google Play", badgeAppleSmall: "حمّله من", badgeGoogleSmall: "احصل عليه من", soon: "قريبًا",
+      modesTitle: "أربع طرق للبدء — كلها بوتيرتك",
+      modesSub: "بدّل متى شئت. لا شيء هنا يقيّدك.",
+      freeTag: "مجاني للأبد", plusTag: "ضمن \u2066YéYéGoGo+\u2069",
+      trial: "٢١ يومًا مجانًا لتجربة كل شيء", trialSub: "الأوضاع الأربعة وخزانة الرفيق وكل ميزات العالم — دون الحاجة إلى بيانات دفع.",
+      wTitle: "خزانة رفيق عالمية — ٨٥٨ إطلالة",
+      wSub: "ألبِس رفيقك إطلالات تقليدية دافئة من أكثر من ١٥٥ بلدًا وثقافة. اختر واحدة لكل مشية.",
+      wNote: "…والمئات غيرها من كل مناطق العالم.",
+      st1n: "٨٥٨",
+      st1l: "إطلالة مرسومة",
+      st2n: "١٥٥+",
+      st2l: "بلدًا وثقافة",
+      st3n: "١٥٥+",
+      st3l: "مدينة وقرية",
+      st4n: "٦",
+      st4l: "رحلات كبرى",
+      celTitle: "١٠ مشاهد احتفال بإطلالتك",
+      celBody: "عند انتهاء مشيتك يتصدّر رفيقك المشهد بالإطلالة التي اخترتها، وحوله أصدقاء يهتفون له، في واحد من ١٠ مشاهد احتفال مرسومة. وشارك أيضًا كولاج العالم ٣×٣ لإطلالاتك.",
+      celAlt: "أربعة مشاهد احتفال مرسومة برفيق يرتدي كيمونو وثوبًا مكسيكيًا وكنتي غانيًا وقفطانًا مغربيًا",
+      worldTitle: "عالم كامل لتمشي فيه",
+      worldSub: "كل مشية قد تأخذك إلى مكان جديد. ارتدِ إطلالة فيزور رفيقك بلدها، وتحصل على مناظر وأختام وتذكارات تحتفظ بها. بلا سلاسل وبلا ضغط — ولا يُؤخذ منك شيء أبدًا.",
+      c1T: "مدن وقرى حقيقية",
+      c1B: "امشِ بجانب معالم من عالم الحكايات في كيوتو وشفشاون وهالشتات وكوسكو وأكثر من ١٥٠ مدينة وقرية أخرى. بطاقة بريدية مرسومة تظهر خلف رفيقك في كل مشية.",
+      c2T: "خريطة العالم وجواز السفر",
+      c2B: "تضيء البلدان على أطلس مرسوم دافئ كلما زرتها. اجمع أختام الجواز، واقرأ ملاحظات ثقافية، وأدِر الكرة الأرضية لإطلالة مفاجئة، واستمتع بأكثر من ٢٠ مناسبة ثقافية ورفّ «جذوري».",
+      c3T: "رفّ التذكارات",
+      c3B: "كل بلد تزوره يضيف تذكارًا تقليديًا إلى رفّك: دمية داروما من كيوتو، وإبريق نحاسي مغربي، ولاما منسوجة من بيرو. ومع كل تذكار حكاية قصيرة عن ماهيته وأصله.",
+      c4T: "غرفة المقتنيات وفناء الحديقة",
+      c4B: "املأ رفّك بـ٤٢ مشية لتفتح غرفة جلوس من عالم الحكايات بإطلالات فصلية من النافذة للسجاد والمنسوجات والمصابيح. وعند ٨٥ مشية يُفتح فناء حديقة مشمس للنوافير والفوانيس وغيرها.",
+      c5T: "٦ رحلات كبرى بمواضيع مختلفة",
+      c5B: "اقطع رحلات من خمس محطات بوتيرتك: طريق الحرير، وشمس المتوسط، وجزر المحيط الهادئ، ونكهات الأمريكتين، ودروب الألب والشمال، وقلب أفريقيا. وأنهِ رحلة لتنال ملصقًا عتيقًا مرسومًا.",
+      c6T: "بطاقات المشي البريدية",
+      c6B: "أرسل إلى أصدقائك وعائلتك بطاقة بريد جوي عتيقة من مشيتك، فيها رفيقك بإطلالته ومناظر المدينة وختم بريدي وكلمة دافئة. بلا تفاخر بالسرعة أو السعرات أبدًا.",
+      c1Alt: "رسم من عالم الحكايات لمدينة كيوتو بمعبد وفوانيس وأزهار الكرز",
+      c2Alt: "خريطة عالم مرسومة بدبابيس قلوب مضيئة ومسار سفر منقّط",
+      c3Alt: "رفّ خشبي عليه تذكارات تقليدية: دمية داروما وإبريق نحاسي ولاما منسوجة وطاحونة دلفت وتميمة العين وحصان دالا",
+      c4Alt: "غرفة جلوس دافئة من عالم الحكايات بسجادة ومصابيح بجانب فناء حديقة مشمس بنافورة من الفسيفساء",
+      c5Alt: "ثلاثة ملصقات رحلات عتيقة مرسومة: جزر المحيط الهادئ وشمس المتوسط وطريق الحرير",
+      c6Alt: "بطاقة بريد جوي عتيقة من كيوتو عليها رفيق بإطلالته وطابع وختم بريدي",
+      worldNote: "كل شيء مفتوح خلال أيامك الـ٢١ المجانية. بعدها تستطيع تصفّح كل شيء؛ أما ارتداء الإطلالات وميزات العالم المرتبطة بها فجزء من ⁦YéYéGoGo+⁩، وكل ما جمعته من قبل يبقى لك.",
+      pTitle: "وعدنا بالخصوصية أولًا",
+      p1: "دون اتصال أولًا", p1s: "يعمل بلا إنترنت، وبياناتك تبقى على جهازك.",
+      p2: "بلا حساب", p2s: "بلا تسجيل أو بريد إلكتروني أو كلمة مرور — أبدًا.",
+      p3: "بلا إعلانات", p3s: "لا إعلانات ولا مشتتات.",
+      p4: "بلا تتبّع", p4s: "لا نتتبّعك ولا نبيع بياناتك أبدًا.",
+      pLink: "اقرأ سياسة الخصوصية كاملة",
+      fPrivacy: "سياسة الخصوصية", fTerms: "شروط الاستخدام", fSupport: "الدعم", rights: "صُنع بعناية للمشاة والمهرولين بهدوء."
+    }
+  };
+
+  function pickLang() {
+    var q = /[?&]lang=(en|es|fr|ar)\b/.exec(location.search);
+    if (q) return q[1];
+    var h = /^#(en|es|fr|ar)$/.exec(location.hash);
+    if (h) return h[1];
+    try { var s = localStorage.getItem(KEY); if (LANGS.indexOf(s) > -1) return s; } catch (e) {}
+    var n = (navigator.language || "en").slice(0, 2).toLowerCase();
+    return LANGS.indexOf(n) > -1 ? n : "en";
+  }
+
+  function setText(el, v) { if (v != null) el.textContent = v; }
+
+  function apply(lang) {
+    var root = document.documentElement;
+    var rtl = lang === "ar";
+    root.lang = lang; root.dir = rtl ? "rtl" : "ltr";
+    var page = document.body.getAttribute("data-page");
+
+    // landing page strings
+    var dict = T[lang];
+    var modes = (app.modes && app.modes[lang]) || {};
+    document.querySelectorAll("[data-i18n]").forEach(function (el) {
+      var k = el.getAttribute("data-i18n");
+      setText(el, dict[k] != null ? dict[k] : modes[k]);
+    });
+    document.querySelectorAll("[data-i18n-alt]").forEach(function (el) {
+      var a = dict[el.getAttribute("data-i18n-alt")];
+      if (a != null) el.setAttribute("alt", a);
+    });
+    document.querySelectorAll("[data-country]").forEach(function (el) {
+      var c = app.countries && app.countries[el.getAttribute("data-country")];
+      if (c) { el.textContent = c[lang]; }
+    });
+    if (!page) { document.title = dict.title; var m = document.querySelector('meta[name="description"]'); if (m) m.content = dict.desc; }
+
+    // legal documents + shared nav/footer strings
+    document.querySelectorAll(".legal-doc").forEach(function (d) { d.hidden = d.getAttribute("data-lang") !== lang; });
+    var legalDoc = document.querySelector('.legal-doc[data-lang="' + lang + '"] h1');
+    if (page && legalDoc) {
+      document.title = legalDoc.textContent + " · YéYéGoGo";
+    }
+    var nav = window.YYGG_NAV && window.YYGG_NAV[lang];
+    if (nav) document.querySelectorAll("[data-nav]").forEach(function (el) { setText(el, nav[el.getAttribute("data-nav")]); });
+
+    // keep language when moving between pages
+    document.querySelectorAll("a[data-keeplang]").forEach(function (a) {
+      var base = a.getAttribute("href").split("?")[0];
+      a.setAttribute("href", base + "?lang=" + lang);
+    });
+    document.querySelectorAll(".lang-btn").forEach(function (b) { b.setAttribute("aria-pressed", String(b.getAttribute("data-set-lang") === lang)); });
+    try { localStorage.setItem(KEY, lang); } catch (e) {}
+  }
+
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest && e.target.closest(".lang-btn");
+    if (!b) return;
+    apply(b.getAttribute("data-set-lang"));
+    if (history.replaceState) history.replaceState(null, "", location.pathname + "?lang=" + b.getAttribute("data-set-lang"));
+  });
+  apply(pickLang());
+})();
