@@ -1,7 +1,7 @@
-/* Tiny vanilla language switcher for yeyegogo.app — EN / ES / FR / AR (+ RTL). No dependencies. */
+/* Tiny vanilla language switcher for yeyegogo.app — EN / ES / FR / AR / PT (+ RTL). No dependencies. */
 (function () {
   "use strict";
-  var LANGS = ["en", "es", "fr", "ar"];
+  var LANGS = ["en", "es", "fr", "ar", "pt"];
   var KEY = "yygg-lang";
   var app = window.YYGG_APP || {};
 
@@ -229,13 +229,69 @@
       p4: "بلا تتبّع", p4s: "لا نتتبّعك ولا نبيع بياناتك أبدًا.",
       pLink: "اقرأ سياسة الخصوصية كاملة",
       fPrivacy: "سياسة الخصوصية", fTerms: "شروط الاستخدام", fSupport: "الدعم", rights: "صُنع بعناية للمشاة والمهرولين بهدوء."
+    },
+    pt: {
+      navPricing: "Preços", prTitle: "Preços simples e sem pressão", prSub: "Comece com 21 dias com tudo liberado. O básico é grátis para sempre; adicione o YéYéGoGo+ quando quiser.", freeName: "Grátis", freePrice: "US$ 0", freePer: "para sempre", fb1: "Começo Leve, Minha Rotina e Planos com Meta", fb2: "Explore e favorite todos os 867 looks", bestValue: "Melhor custo-benefício", yearName: "Anual", yearPrice: "US$ 29,99", yearPer: "por ano", yearTrial: "7 dias de teste gratuito para novos assinantes", yearSave: "Cerca de US$ 2,50 por mês: economia de 58%", monthName: "Mensal", monthPrice: "US$ 5,99", monthPer: "por mês", monthNote: "Cancele quando quiser", plusIncl: "Monte o Seu, vestir looks no seu parceiro e todos os recursos de viagem pelo mundo", lifetime: "Prefere pagar uma vez só? O Vitalício custa US$ 59,99, ou US$ 44,99 no preço de lançamento durante os primeiros 90 dias.", priceNote: "Preços em dólares americanos. O preço na sua moeda aparece na App Store ou no Google Play antes de você confirmar. As assinaturas são renovadas automaticamente, a menos que sejam canceladas pelo menos 24 horas antes do fim do período atual.", faqTitle: "Perguntas frequentes", q1: "O que é grátis?", a1: "Começo Leve, Minha Rotina e Planos com Meta são grátis para sempre, e você pode explorar e favoritar todos os 867 looks.", q2: "O que o YéYéGoGo+ acrescenta?", a2: "Monte o Seu e o plano semanal, vestir looks no seu parceiro e os recursos de viagem pelo mundo que vêm junto: carimbos no passaporte, paisagens das cidades, suvenires, tesouros, Grandes Roteiros e cartões-postais.", q3: "Como funcionam os 21 dias e o teste gratuito?", a3: "Todo mundo ganha 21 dias com tudo liberado, sem precisar de dados de pagamento. Se depois você escolher o plano anual, novos assinantes ainda ganham 7 dias de teste gratuito; cancele pelo menos 24 horas antes do fim e nada será cobrado.", q4: "Posso cancelar?", a4: "Sim, quando quiser, nos ajustes da sua conta da App Store ou do Google Play. Você continua com o YéYéGoGo+ até o fim do período pago, e tudo o que você colecionou continua seu.",
+      title: "YéYéGoGo · Caminhe e corra no seu ritmo",
+      desc: "Caminhe e corra no seu ritmo, sem culpa por velocidade, calorias ou sequências. Um app aconchegante que funciona offline, com 867 looks de mais de 155 países, cidades de livro ilustrado, suvenires e um mapa-múndi para explorar.",
+      navWorld: "Mundo", navModes: "Modos", navWardrobe: "Guarda-roupa", navPrivacy: "Privacidade",
+      eyebrow: "Seu parceiro tranquilo de caminhada e corrida",
+      h1a: "Caminhe e corra no seu ritmo", h1b: "sem culpa por velocidade, calorias ou sequências.",
+      sub: "Um parceirinho carinhoso torce por você em cada treino. Sem rankings, sem pressão: o seu ritmo, o seu dia.",
+      badgeApple: "App Store", badgeGoogle: "Google Play", badgeAppleSmall: "Baixe na", badgeGoogleSmall: "Disponível no", soon: "Em breve",
+      modesTitle: "Quatro jeitos de começar, todos no seu ritmo",
+      modesSub: "Dá para trocar quando quiser. Nada aqui te prende.",
+      freeTag: "Grátis para sempre", plusTag: "No YéYéGoGo+",
+      trial: "21 dias com tudo liberado", trialSub: "os quatro modos, o Guarda-roupa do Parceiro e todos os recursos de viagem pelo mundo, sem precisar de dados de pagamento.",
+      wTitle: "O guarda-roupa do seu parceiro: 867 looks do mundo todo",
+      wSub: "Vista seu parceiro com looks tradicionais e aconchegantes de mais de 155 países e culturas. Escolha um para cada caminhada.",
+      wNote: "…e centenas de outros, de todas as regiões do mundo.",
+      st1n: "867",
+      st1l: "looks ilustrados",
+      st2n: "155+",
+      st2l: "países e culturas",
+      st3n: "155+",
+      st3l: "cidades e vilarejos",
+      st4n: "6",
+      st4l: "Grandes Roteiros",
+      celTitle: "10 cenas de comemoração com seu parceiro bem vestido",
+      celBody: "Terminou a caminhada? Seu parceiro vira o centro da festa com o look que você escolheu, cercado de amigos torcendo, em uma de 10 cenas de comemoração de livro ilustrado. Dá também para compartilhar uma Colagem Mundial 3×3 com seus looks.",
+      celAlt: "Quatro cenas de comemoração de livro ilustrado com um parceiro de quimono, vestido mexicano, kente de Gana e cafetã marroquino",
+      worldTitle: "Um mundo inteiro para percorrer",
+      worldSub: "Cada caminhada pode levar você a um lugar novo. Vista um look e seu parceiro visita o país dele, com paisagens, carimbos e suvenires para guardar. Sem sequências, sem pressão: nada é tirado de você.",
+      c1T: "Cidades e vilarejos de verdade",
+      c1B: "Passe por pontos turísticos de livro ilustrado em Kyoto, Chefchaouen, Hallstatt, Cusco e mais de 150 cidades e vilarejos. Um cartão-postal ilustrado aparece atrás do seu parceiro em cada caminhada.",
+      c2T: "Mapa-Múndi e Passaporte",
+      c2B: "Os países se acendem em um atlas ilustrado e aconchegante conforme você visita. Junte carimbos no passaporte, leia notas culturais, gire o globo para sortear um look surpresa e aproveite mais de 20 datas comemorativas do mundo e a prateleira Minhas Raízes.",
+      c3T: "Prateleira de Suvenires",
+      c3B: "Cada país que você visita coloca uma lembrança tradicional na sua prateleira: um boneco Daruma de Kyoto, um bule de latão marroquino, uma lhama tecida do Peru. Cada uma vem com uma historinha sobre o que é e de onde vem.",
+      c4T: "Sala do Colecionador e Pátio do Jardim",
+      c4B: "Complete sua prateleira com 42 caminhadas e desbloqueie uma sala de livro ilustrado, com vista da janela que muda com as estações, para tapetes, tapeçarias e luminárias. Com 85 caminhadas, abre um Pátio Ensolarado do Jardim para fontes, lanternas e muito mais.",
+      c5T: "6 Grandes Roteiros temáticos",
+      c5B: "Faça roteiros de cinco paradas no seu ritmo: A Rota da Seda, Sol do Mediterrâneo, Ilhas do Pacífico, Sabores das Américas, Trilhas Alpinas e Nórdicas e Coração da África. Ao terminar um, você ganha um pôster vintage de livro ilustrado.",
+      c6T: "Cartões-postais das caminhadas",
+      c6B: "Mande para amigos e família um cartão-postal vintage de correio aéreo da sua caminhada, com seu parceiro bem vestido, a paisagem da cidade, um carimbo postal e um recado carinhoso. Sem se gabar de ritmo ou calorias, nunca.",
+      c1Alt: "Ilustração de livro infantil de Kyoto com um pagode, lanternas e cerejeiras em flor",
+      c2Alt: "Mapa-múndi ilustrado com marcadores de coração brilhantes e uma trilha de viagem tracejada",
+      c3Alt: "Uma prateleira de madeira com suvenires tradicionais: um boneco Daruma, um bule de latão, uma lhama tecida, um moinho de Delft, um amuleto de olho grego e um cavalinho de Dala",
+      c4Alt: "Uma sala aconchegante de livro ilustrado com tapete e luminárias ao lado de um pátio ensolarado com uma fonte de mosaico",
+      c5Alt: "Três pôsteres vintage de roteiros de livro ilustrado: Ilhas do Pacífico, Sol do Mediterrâneo e A Rota da Seda",
+      c6Alt: "Um cartão-postal vintage de correio aéreo de Kyoto com um parceiro bem vestido, um selo e um carimbo postal",
+      worldNote: "Tudo fica liberado durante seus 21 dias grátis. Depois, você continua podendo explorar tudo; vestir looks no seu parceiro, com os recursos de viagem que vêm junto, faz parte do YéYéGoGo+, e tudo o que você já colecionou continua seu.",
+      pTitle: "Nossa promessa de privacidade",
+      p1: "Funciona offline", p1s: "Funciona sem internet; seus dados ficam no seu aparelho.",
+      p2: "Sem conta", p2s: "Sem cadastro, e-mail ou senha, nunca.",
+      p3: "Sem anúncios", p3s: "Zero publicidade, zero distrações.",
+      p4: "Sem rastreamento", p4s: "Nunca rastreamos você nem vendemos seus dados.",
+      pLink: "Leia nossa Política de Privacidade completa",
+      fPrivacy: "Política de Privacidade", fTerms: "Termos de Uso", fSupport: "Suporte", rights: "Feito com carinho para quem caminha e corre sem pressa."
     }
   };
 
   function pickLang() {
-    var q = /[?&]lang=(en|es|fr|ar)\b/.exec(location.search);
+    var q = /[?&]lang=(en|es|fr|ar|pt)\b/.exec(location.search);
     if (q) return q[1];
-    var h = /^#(en|es|fr|ar)$/.exec(location.hash);
+    var h = /^#(en|es|fr|ar|pt)$/.exec(location.hash);
     if (h) return h[1];
     try { var s = localStorage.getItem(KEY); if (LANGS.indexOf(s) > -1) return s; } catch (e) {}
     var n = (navigator.language || "en").slice(0, 2).toLowerCase();
@@ -247,7 +303,7 @@
   function apply(lang) {
     var root = document.documentElement;
     var rtl = lang === "ar";
-    root.lang = lang; root.dir = rtl ? "rtl" : "ltr";
+    root.lang = lang === "pt" ? "pt-BR" : lang; root.dir = rtl ? "rtl" : "ltr";
     var page = document.body.getAttribute("data-page");
 
     // landing page strings

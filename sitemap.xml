@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://yeyegogo.app/</loc></url>
-  <url><loc>https://yeyegogo.app/privacy/</loc></url>
-  <url><loc>https://yeyegogo.app/terms/</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://yeyegogo.app/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yeyegogo.app/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yeyegogo.app/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yeyegogo.app/?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yeyegogo.app/?lang=ar"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yeyegogo.app/?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yeyegogo.app/"/>
+  </url>
+  <url>
+    <loc>https://yeyegogo.app/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yeyegogo.app/privacy/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yeyegogo.app/privacy/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yeyegogo.app/privacy/?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yeyegogo.app/privacy/?lang=ar"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yeyegogo.app/privacy/?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yeyegogo.app/privacy/"/>
+  </url>
+  <url>
+    <loc>https://yeyegogo.app/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yeyegogo.app/terms/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yeyegogo.app/terms/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yeyegogo.app/terms/?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yeyegogo.app/terms/?lang=ar"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yeyegogo.app/terms/?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yeyegogo.app/terms/"/>
+  </url>
 </urlset>
