@@ -265,6 +265,18 @@
       var c = app.countries && app.countries[el.getAttribute("data-country")];
       if (c) { el.textContent = c[lang]; }
     });
+    document.querySelectorAll("[data-outfit]").forEach(function (el) {
+      var o = app.outfits && app.outfits[el.getAttribute("data-outfit")];
+      if (!o) return;
+      var name = (o.name && (o.name[lang] || o.name.en)) || "";
+      var place = (o.place && (o.place[lang] || o.place.en)) || "";
+      var b = el.querySelector("b");
+      var span = el.querySelector("span");
+      var img = el.querySelector("img");
+      if (b && place) b.textContent = place;
+      if (span && name) span.textContent = name;
+      if (img && (place || name)) img.setAttribute("alt", place && name ? place + " · " + name : (name || place));
+    });
     if (!page) { document.title = dict.title; var m = document.querySelector('meta[name="description"]'); if (m) m.content = dict.desc; }
 
     // legal documents + shared nav/footer strings
