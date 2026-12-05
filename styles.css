@@ -205,3 +205,5 @@ section.block{padding:64px 0}
   .invite-promises{grid-template-columns:1fr}
   .invite-card .badge{min-width:0;width:100%}
 }
+
+.invite-reply{font-weight:800;color:var(--plum);margin:0 0 16px;font-size:1.05rem}
