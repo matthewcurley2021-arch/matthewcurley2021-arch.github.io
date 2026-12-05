@@ -186,3 +186,22 @@ section.block{padding:64px 0}
 .faq summary{cursor:pointer;font-weight:800}
 .faq details p{margin:10px 0 0}
 @media (max-width:900px){.price-grid{grid-template-columns:1fr;max-width:30em;margin:0 auto}}
+
+/* invite landing */
+.invite-card{text-align:center}
+.invite-icon{display:block;margin:0 auto 18px;width:88px;height:88px;border-radius:22px;box-shadow:var(--shadow)}
+.invite-card h1{font-size:clamp(1.9rem,4.5vw,2.6rem);font-weight:800;color:var(--plum);margin:0 0 16px}
+.invite-card .lead{font-size:1.15rem;background:var(--cream-soft);padding:14px 18px;border-radius:16px;border-inline-start:5px solid var(--coral);text-align:start;margin:0 0 18px}
+.invite-soon{font-weight:700;margin:0 0 18px}
+.invite-card .badges{justify-content:center;margin:0 0 22px}
+.invite-more-wrap{margin:8px 0 28px}
+.invite-more{display:inline-block;background:var(--plum);color:#fff;font-weight:800;text-decoration:none;padding:14px 22px;border-radius:999px;min-height:48px;line-height:1.2}
+.invite-more:hover{opacity:.92}
+.invite-promises{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,1fr);gap:12px;text-align:start}
+.invite-promises li{background:var(--cream-soft);border-radius:16px;padding:14px 16px}
+.invite-promises strong{display:block;color:var(--plum);margin-bottom:4px}
+.invite-promises span{font-size:.95rem}
+@media (max-width:520px){
+  .invite-promises{grid-template-columns:1fr}
+  .invite-card .badge{min-width:0;width:100%}
+}

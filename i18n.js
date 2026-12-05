@@ -61,7 +61,14 @@
       p3: "No ads", p3s: "Zero advertising, zero distractions.",
       p4: "No tracking", p4s: "We never track you or sell your data.",
       pLink: "Read our full Privacy Policy",
-      fPrivacy: "Privacy Policy", fTerms: "Terms of Use", fSupport: "Support", rights: "Made with care for gentle walkers & joggers."
+      fPrivacy: "Privacy Policy", fTerms: "Terms of Use", fSupport: "Support", rights: "Made with care for gentle walkers & joggers.",
+      invTitle: "A friend invited you to walk with YéYéGoGo",
+      invDesc: "YéYéGoGo is a gentle app for walking or jogging at your own pace. Coming soon to the App Store and Google Play.",
+      invEyebrow: "A friend thought you might like this",
+      invH1: "Come walk with YéYéGoGo",
+      invLead: "YéYéGoGo is a gentle app for walking or jogging at your own pace. No speed, calorie, or streak guilt. You can start as a beginner, walk with a buddy on one phone, and keep your data on your device.",
+      invSoon: "Coming soon to the App Store and Google Play. We'll have download links here when the app is ready.",
+      invMore: "Learn more about YéYéGoGo",
     },
     es: {
       navPricing: "Precios", prTitle: "Precios sencillos y sin presión", prSub: "Empieza con 21 días con todo abierto. Lo básico es gratis para siempre; añade YéYéGoGo+ cuando quieras.", freeName: "Gratis", freePrice: "US$0", freePer: "para siempre", fb1: "Inicio suave, Mi rutina y Planes con meta", fb2: "Explora y guarda como favoritos los 867 atuendos", bestValue: "Mejor precio", yearName: "Anual", yearPrice: "US$29.99", yearPer: "al año", yearTrial: "7 días de prueba gratis para nuevos suscriptores", yearSave: "Unos US$2.50 al mes: ahorras un 58 %", monthName: "Mensual", monthPrice: "US$5.99", monthPer: "al mes", monthNote: "Cancela cuando quieras", plusIncl: "Crea el tuyo, ponerle atuendos a tu compañero y todas las funciones de viaje por el mundo", lifetime: "¿Prefieres pagar una sola vez? De por vida cuesta US$59.99, o US$44.99 con el precio para los primeros caminantes durante los 90 días siguientes al lanzamiento.", priceNote: "Precios en dólares estadounidenses. Tu precio local aparece en App Store o Google Play antes de confirmar. Las suscripciones se renuevan automáticamente salvo que las canceles al menos 24 horas antes de que termine el periodo actual.", faqTitle: "Preguntas frecuentes", q1: "¿Qué es gratis?", a1: "Inicio suave, Mi rutina y Planes con meta son gratis para siempre, y puedes explorar y guardar como favoritos los 867 atuendos.", q2: "¿Qué añade YéYéGoGo+?", a2: "Crea el tuyo y el plan semanal, ponerle atuendos a tu compañero y las funciones de viaje por el mundo que vienen con ellos: sellos del pasaporte, paisajes de ciudades, recuerdos, tesoros, Grandes Viajes y postales.", q3: "¿Cómo funcionan los 21 días y la prueba gratis?", a3: "Todo el mundo tiene 21 días con todo abierto, sin datos de pago. Si luego eliges el plan anual, los nuevos suscriptores tienen además 7 días de prueba gratis; cancela al menos 24 horas antes de que termine y no se te cobrará nada.", q4: "¿Puedo cancelar?", a4: "Sí, cuando quieras, en los ajustes de tu cuenta de App Store o Google Play. Conservas YéYéGoGo+ hasta el final del periodo pagado, y todo lo que reuniste sigue siendo tuyo.",
@@ -118,7 +125,14 @@
       p3: "Sin anuncios", p3s: "Cero publicidad, cero distracciones.",
       p4: "Sin rastreo", p4s: "Nunca te rastreamos ni vendemos tus datos.",
       pLink: "Lee nuestra Política de privacidad completa",
-      fPrivacy: "Política de privacidad", fTerms: "Términos de uso", fSupport: "Soporte", rights: "Hecho con cariño para quienes caminan y trotan con calma."
+      fPrivacy: "Política de privacidad", fTerms: "Términos de uso", fSupport: "Soporte", rights: "Hecho con cariño para quienes caminan y trotan con calma.",
+      invTitle: "Alguien te invitó a caminar con YéYéGoGo",
+      invDesc: "YéYéGoGo es una app suave para caminar o trotar a tu ritmo. Próximamente en App Store y Google Play.",
+      invEyebrow: "Alguien pensó que esto podría gustarte",
+      invH1: "Ven a caminar con YéYéGoGo",
+      invLead: "YéYéGoGo es una app suave para caminar o trotar a tu ritmo. Sin culpa por la velocidad, las calorías o las rachas. Puedes empezar desde cero, caminar en compañía con un solo teléfono, y guardar tus datos en tu dispositivo.",
+      invSoon: "Próximamente en App Store y Google Play. Aquí aparecerán los enlaces de descarga cuando la app esté lista.",
+      invMore: "Conocer más sobre YéYéGoGo",
     },
     fr: {
       navPricing: "Tarifs", prTitle: "Des tarifs simples et tout doux", prSub: "Commence avec 21 jours où tout est ouvert. L’essentiel reste gratuit pour toujours ; ajoute YéYéGoGo+ quand tu veux.", freeName: "Gratuit", freePrice: "0 $ US", freePer: "pour toujours", fb1: "Départ en douceur, Ma routine et Objectifs", fb2: "Parcours les 867 tenues et mets-les en favoris", bestValue: "Meilleure offre", yearName: "Annuel", yearPrice: "29,99 $ US", yearPer: "par an", yearTrial: "7 jours d’essai gratuit pour les nouveaux abonnés", yearSave: "Environ 2,50 $ US par mois, soit 58 % d’économie", monthName: "Mensuel", monthPrice: "5,99 $ US", monthPer: "par mois", monthNote: "Annule quand tu veux", plusIncl: "À ma façon, les tenues à porter et tout le tour du monde", lifetime: "Tu préfères payer une seule fois ? L’achat à vie coûte 59,99 $ US, ou 44,99 $ US au tarif premiers marcheurs pendant les 90 jours qui suivent le lancement.", priceNote: "Prix indiqués en dollars américains. Ton prix local s’affiche dans l’App Store ou Google Play avant ta confirmation. Les abonnements se renouvellent automatiquement, sauf annulation au moins 24 heures avant la fin de la période en cours.", faqTitle: "Questions fréquentes", q1: "Qu’est-ce qui est gratuit ?", a1: "Départ en douceur, Ma routine et Objectifs restent gratuits pour toujours, et tu peux parcourir les 867 tenues et les mettre en favoris.", q2: "Qu’apporte YéYéGoGo+ ?", a2: "À ma façon et le planning de la semaine, les tenues à porter et tout le tour du monde qui va avec : tampons de passeport, décors de villes, souvenirs, trésors, Grands Voyages et cartes postales.", q3: "Comment fonctionnent les 21 jours et l’essai gratuit ?", a3: "Tout le monde profite de 21 jours où tout est ouvert, sans coordonnées de paiement. Si tu choisis ensuite l’abonnement annuel, les nouveaux abonnés ont en plus 7 jours d’essai gratuit ; annule au moins 24 heures avant la fin et rien ne te sera débité.", q4: "Je peux annuler ?", a4: "Oui, à tout moment, dans les réglages de ton compte App Store ou Google Play. Tu gardes YéYéGoGo+ jusqu’à la fin de la période payée, et tout ce que tu as collecté reste à toi.",
@@ -175,7 +189,14 @@
       p3: "Aucune publicité", p3s: "Zéro pub, zéro distraction.",
       p4: "Aucun suivi", p4s: "Nous ne te suivons pas et ne vendons jamais tes données.",
       pLink: "Lire notre Politique de confidentialité complète",
-      fPrivacy: "Politique de confidentialité", fTerms: "Conditions d’utilisation", fSupport: "Assistance", rights: "Fait avec soin pour les marcheurs et joggeurs tout en douceur."
+      fPrivacy: "Politique de confidentialité", fTerms: "Conditions d’utilisation", fSupport: "Assistance", rights: "Fait avec soin pour les marcheurs et joggeurs tout en douceur.",
+      invTitle: "Quelqu’un t’invite à marcher avec YéYéGoGo",
+      invDesc: "YéYéGoGo est une appli douce pour marcher ou trottiner à ton rythme. Bientôt sur l’App Store et Google Play.",
+      invEyebrow: "Quelqu’un a pensé que ça pourrait te plaire",
+      invH1: "Viens marcher avec YéYéGoGo",
+      invLead: "YéYéGoGo est une appli douce pour marcher ou trottiner à ton rythme. Pas de culpabilité liée à la vitesse, aux calories ou aux séries. Tu peux commencer tout doucement, marcher à deux sur un seul téléphone, et garder tes données sur ton appareil.",
+      invSoon: "Bientôt sur l’App Store et Google Play. Les liens de téléchargement apparaîtront ici dès que l’appli sera prête.",
+      invMore: "En savoir plus sur YéYéGoGo",
     },
     ar: {
       navPricing: "الأسعار", prTitle: "أسعار بسيطة ولطيفة", prSub: "ابدأ بـ21 يومًا وكل شيء متاح. تبقى الأساسيات مجانية إلى الأبد، وأضف ⁦YéYéGoGo+⁩ متى شئت.", freeName: "مجاني", freePrice: "⁦0 US$⁩", freePer: "إلى الأبد", fb1: "«بداية سهلة» و«روتيني» و«خطط بأهداف»", fb2: "تصفّح الأزياء الـ867 كلها وأضفها إلى المفضّلة", bestValue: "الأفضل قيمةً", yearName: "سنوي", yearPrice: "⁦29.99 US$⁩", yearPer: "سنويًا", yearTrial: "تجربة مجانية لمدة 7 أيام للمشتركين الجدد", yearSave: "نحو ⁦2.50 US$⁩ شهريًا، أي توفير 58%", monthName: "شهري", monthPrice: "⁦5.99 US$⁩", monthPer: "شهريًا", monthNote: "ألغِ في أي وقت", plusIncl: "«صمّم خطتك» وارتداء الأزياء وكل ميزات السفر حول العالم", lifetime: "تفضّل الدفع مرة واحدة؟ الشراء مدى الحياة بسعر ⁦59.99 US$⁩، أو ⁦44.99 US$⁩ بسعر الأعضاء الأوائل خلال أول 90 يومًا بعد الإطلاق.", priceNote: "الأسعار المعروضة بالدولار الأمريكي. يظهر سعرك المحلي في ⁦App Store⁩ أو ⁦Google Play⁩ قبل التأكيد. تتجدد الاشتراكات تلقائيًا ما لم تُلغَ قبل 24 ساعة على الأقل من نهاية الفترة الحالية.", faqTitle: "أسئلة شائعة", q1: "ما الذي يبقى مجانيًا؟", a1: "تبقى «بداية سهلة» و«روتيني» و«خطط بأهداف» مجانية إلى الأبد، ويمكنك تصفّح الأزياء الـ867 كلها وإضافتها إلى المفضّلة.", q2: "ماذا يضيف ⁦YéYéGoGo+⁩؟", a2: "وضع «صمّم خطتك» والخطة الأسبوعية، وارتداء الأزياء، وميزات السفر حول العالم المرتبطة بها: أختام جواز السفر ومشاهد المدن والتذكارات والكنوز والرحلات الكبرى والبطاقات البريدية.", q3: "كيف تعمل الأيام الـ21 والتجربة المجانية؟", a3: "يحصل الجميع على 21 يومًا وكل شيء متاح، دون الحاجة إلى بيانات دفع. وإذا اخترت بعدها الاشتراك السنوي، يحصل المشتركون الجدد أيضًا على تجربة مجانية لمدة 7 أيام؛ ألغِ الاشتراك قبل 24 ساعة على الأقل من نهايتها ولن يُخصم منك أي مبلغ.", q4: "هل يمكنني الإلغاء؟", a4: "نعم، في أي وقت من إعدادات حسابك في ⁦App Store⁩ أو ⁦Google Play⁩. يبقى ⁦YéYéGoGo+⁩ لديك حتى نهاية الفترة المدفوعة، وكل ما جمعته يبقى لك.",
@@ -232,7 +253,14 @@
       p3: "بلا إعلانات", p3s: "لا إعلانات ولا مشتتات.",
       p4: "بلا تتبّع", p4s: "لا نتتبّعك ولا نبيع بياناتك أبدًا.",
       pLink: "اقرأ سياسة الخصوصية كاملة",
-      fPrivacy: "سياسة الخصوصية", fTerms: "شروط الاستخدام", fSupport: "الدعم", rights: "صُنع بعناية للمشاة والمهرولين بهدوء."
+      fPrivacy: "سياسة الخصوصية", fTerms: "شروط الاستخدام", fSupport: "الدعم", rights: "صُنع بعناية للمشاة والمهرولين بهدوء.",
+      invTitle: "دعوة للمشي مع YéYéGoGo",
+      invDesc: "YéYéGoGo تطبيق هادئ للمشي أو الهرولة على مهلك. قريباً على App Store وGoogle Play.",
+      invEyebrow: "شخص ما رأى أن هذا قد يعجبك",
+      invH1: "هيا نمشي مع YéYéGoGo",
+      invLead: "YéYéGoGo تطبيق هادئ للمشي أو الهرولة على مهلك. بلا شعور بالذنب بسبب السرعة أو السعرات أو السلاسل. يمكن البدء بسهولة، والمشي برفقة شخص على هاتف واحد، والاحتفاظ بالبيانات على جهازك.",
+      invSoon: "قريباً على App Store وGoogle Play. ستظهر روابط التنزيل هنا عندما يصبح التطبيق جاهزاً.",
+      invMore: "معرفة المزيد عن YéYéGoGo",
     },
     pt: {
       navPricing: "Preços", prTitle: "Preços simples e sem pressão", prSub: "Comece com 21 dias com tudo liberado. O básico é grátis para sempre; adicione o YéYéGoGo+ quando quiser.", freeName: "Grátis", freePrice: "US$ 0", freePer: "para sempre", fb1: "Começo Leve, Minha Rotina e Planos com Meta", fb2: "Explore e favorite todos os 867 looks", bestValue: "Melhor custo-benefício", yearName: "Anual", yearPrice: "US$ 29,99", yearPer: "por ano", yearTrial: "7 dias de teste gratuito para novos assinantes", yearSave: "Cerca de US$ 2,50 por mês: economia de 58%", monthName: "Mensal", monthPrice: "US$ 5,99", monthPer: "por mês", monthNote: "Cancele quando quiser", plusIncl: "Monte o Seu, vestir looks no seu parceiro e todos os recursos de viagem pelo mundo", lifetime: "Prefere pagar uma vez só? O Vitalício custa US$ 59,99, ou US$ 44,99 no preço de lançamento durante os primeiros 90 dias.", priceNote: "Preços em dólares americanos. O preço na sua moeda aparece na App Store ou no Google Play antes de você confirmar. As assinaturas são renovadas automaticamente, a menos que sejam canceladas pelo menos 24 horas antes do fim do período atual.", faqTitle: "Perguntas frequentes", q1: "O que é grátis?", a1: "Começo Leve, Minha Rotina e Planos com Meta são grátis para sempre, e você pode explorar e favoritar todos os 867 looks.", q2: "O que o YéYéGoGo+ acrescenta?", a2: "Monte o Seu e o plano semanal, vestir looks no seu parceiro e os recursos de viagem pelo mundo que vêm junto: carimbos no passaporte, paisagens das cidades, suvenires, tesouros, Grandes Roteiros e cartões-postais.", q3: "Como funcionam os 21 dias e o teste gratuito?", a3: "Todo mundo ganha 21 dias com tudo liberado, sem precisar de dados de pagamento. Se depois você escolher o plano anual, novos assinantes ainda ganham 7 dias de teste gratuito; cancele pelo menos 24 horas antes do fim e nada será cobrado.", q4: "Posso cancelar?", a4: "Sim, quando quiser, nos ajustes da sua conta da App Store ou do Google Play. Você continua com o YéYéGoGo+ até o fim do período pago, e tudo o que você colecionou continua seu.",
@@ -289,7 +317,14 @@
       p3: "Sem anúncios", p3s: "Zero publicidade, zero distrações.",
       p4: "Sem rastreamento", p4s: "Nunca rastreamos você nem vendemos seus dados.",
       pLink: "Leia nossa Política de Privacidade completa",
-      fPrivacy: "Política de Privacidade", fTerms: "Termos de Uso", fSupport: "Suporte", rights: "Feito com carinho para quem caminha e corre sem pressa."
+      fPrivacy: "Política de Privacidade", fTerms: "Termos de Uso", fSupport: "Suporte", rights: "Feito com carinho para quem caminha e corre sem pressa.",
+      invTitle: "Alguém te convidou para caminhar com o YéYéGoGo",
+      invDesc: "YéYéGoGo é um app leve para caminhar ou trotar no seu ritmo. Em breve na App Store e no Google Play.",
+      invEyebrow: "Alguém pensou que isso podia te agradar",
+      invH1: "Venha caminhar com o YéYéGoGo",
+      invLead: "YéYéGoGo é um app leve para caminhar ou trotar no seu ritmo. Sem culpa por velocidade, calorias ou sequências. Você pode começar do zero, caminhar em companhia com um só celular, e guardar seus dados no seu aparelho.",
+      invSoon: "Em breve na App Store e no Google Play. Os links de download aparecem aqui quando o app estiver pronto.",
+      invMore: "Saiba mais sobre o YéYéGoGo",
     }
   };
 
@@ -339,6 +374,11 @@
       if (img && (place || name)) img.setAttribute("alt", place && name ? place + " · " + name : (name || place));
     });
     if (!page) { document.title = dict.title; var m = document.querySelector('meta[name="description"]'); if (m) m.content = dict.desc; }
+    if (page === "invite") {
+      document.title = dict.invTitle || dict.title;
+      var im = document.querySelector('meta[name="description"]');
+      if (im && dict.invDesc) im.content = dict.invDesc;
+    }
 
     // legal documents + shared nav/footer strings
     document.querySelectorAll(".legal-doc").forEach(function (d) { d.hidden = d.getAttribute("data-lang") !== lang; });
