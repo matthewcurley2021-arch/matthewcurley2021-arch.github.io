@@ -55,7 +55,7 @@ h1,h2,h3{font-family:var(--font-head);line-height:1.15;margin:0 0 .5em;color:var
 /* sections */
 section.block{padding:64px 0}
 .section-head{text-align:center;max-width:44em;margin:0 auto 36px}
-.section-head h2{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800}
+.section-head h2{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800;text-wrap:balance}
 .section-head p{margin:0;font-size:1.1rem}
 .modes{background:var(--cream-soft)}
 .mode-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
