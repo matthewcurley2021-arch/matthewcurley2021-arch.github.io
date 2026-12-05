@@ -7,6 +7,7 @@
 
   var T = {
     en: {
+      navPricing: "Pricing", prTitle: "Simple, gentle pricing", prSub: "Start with 21 days of everything. The basics stay free forever; add YéYéGoGo+ whenever you’re ready.", freeName: "Free", freePrice: "$0", freePer: "forever", fb1: "Easy Start, My Routine and Goal Plans", fb2: "Browse and favorite all 858 outfits", bestValue: "Best value", yearName: "Yearly", yearPrice: "$29.99", yearPer: "per year", yearTrial: "7-day free trial for new subscribers", yearSave: "About $2.50 a month — save 58%", monthName: "Monthly", monthPrice: "$5.99", monthPer: "per month", monthNote: "Cancel anytime", plusIncl: "Build Your Own, wearing outfits and every world feature", lifetime: "Prefer to pay once? Lifetime is $59.99, or $44.99 at the founding price during the first 90 days after launch.", priceNote: "Prices shown in US dollars. Your local price appears in the App Store or Google Play before you confirm. Subscriptions renew automatically unless canceled at least 24 hours before the current period ends.", faqTitle: "Questions", q1: "What’s free?", a1: "Easy Start, My Routine and Goal Plans stay free forever, and you can browse and favorite all 858 outfits.", q2: "What does YéYéGoGo+ add?", a2: "Build Your Own and the weekly plan, wearing outfits, and the world features that come with them: passport stamps, city scenery, souvenirs, treasures, Grand Tours and postcards.", q3: "How do the 21 days and the free trial work?", a3: "Everyone gets 21 days with everything open, no payment details needed. If you then choose the yearly plan, new subscribers also get a 7-day free trial; cancel at least 24 hours before it ends and you won’t be charged.", q4: "Can I cancel?", a4: "Yes, anytime in your App Store or Google Play account settings. You keep YéYéGoGo+ until the end of the period you paid for, and everything you’ve collected stays yours.",
       title: "YéYéGoGo — a gentle walk-jog companion",
       desc: "Walk and jog at your own pace — zero speed, calorie, or streak guilt. A cozy, offline-first companion with 858 outfits from 155+ countries, storybook cities, souvenirs and a world map to explore.",
       navWorld: "World", navModes: "Modes", navWardrobe: "Wardrobe", navPrivacy: "Privacy",
@@ -17,7 +18,7 @@
       modesTitle: "Four ways to start — all at your pace",
       modesSub: "Switch anytime. Nothing here locks you in.",
       freeTag: "Free forever", plusTag: "In YéYéGoGo+",
-      trial: "21 days free to try everything", trialSub: "all four modes, the Buddy Wardrobe and every world feature — no payment details needed.",
+      trial: "21 days with everything open", trialSub: "all four modes, the Buddy Wardrobe and every world feature — no payment details needed.",
       wTitle: "A global buddy wardrobe — 858 outfits",
       wSub: "Dress up your buddy in cozy traditional looks from 155+ countries and cultures. Equip one for every walk.",
       wNote: "…and hundreds more, from every region of the world.",
@@ -62,6 +63,7 @@
       fPrivacy: "Privacy Policy", fTerms: "Terms of Use", fSupport: "Support", rights: "Made with care for gentle walkers & joggers."
     },
     es: {
+      navPricing: "Precios", prTitle: "Precios sencillos y amables", prSub: "Empieza con 21 días con todo incluido. Lo básico es gratis para siempre; añade YéYéGoGo+ cuando quieras.", freeName: "Gratis", freePrice: "US$0", freePer: "para siempre", fb1: "Inicio suave, Mi rutina y Planes con meta", fb2: "Explora y guarda como favoritos los 858 atuendos", bestValue: "Mejor precio", yearName: "Anual", yearPrice: "US$29.99", yearPer: "al año", yearTrial: "7 días de prueba gratis para nuevos suscriptores", yearSave: "Unos US$2.50 al mes: ahorras un 58 %", monthName: "Mensual", monthPrice: "US$5.99", monthPer: "al mes", monthNote: "Cancela cuando quieras", plusIncl: "Crea el tuyo, vestir los atuendos y todas las funciones del mundo", lifetime: "¿Prefieres pagar una sola vez? De por vida cuesta US$59.99, o US$44.99 con el precio fundador durante los primeros 90 días tras el lanzamiento.", priceNote: "Precios en dólares estadounidenses. Tu precio local aparece en App Store o Google Play antes de confirmar. Las suscripciones se renuevan automáticamente salvo que las canceles al menos 24 horas antes de que termine el periodo actual.", faqTitle: "Preguntas frecuentes", q1: "¿Qué es gratis?", a1: "Inicio suave, Mi rutina y Planes con meta son gratis para siempre, y puedes explorar y guardar como favoritos los 858 atuendos.", q2: "¿Qué añade YéYéGoGo+?", a2: "Crea el tuyo y el plan semanal, vestir los atuendos y las funciones del mundo que vienen con ellos: sellos del pasaporte, paisajes de ciudades, recuerdos, tesoros, grandes viajes y postales.", q3: "¿Cómo funcionan los 21 días y la prueba gratis?", a3: "Todo el mundo tiene 21 días con todo abierto, sin datos de pago. Si luego eliges el plan anual, los nuevos suscriptores tienen además 7 días de prueba gratis; cancela al menos 24 horas antes de que termine y no se te cobrará nada.", q4: "¿Puedo cancelar?", a4: "Sí, cuando quieras, en los ajustes de tu cuenta de App Store o Google Play. Conservas YéYéGoGo+ hasta el final del periodo pagado, y todo lo que reuniste sigue siendo tuyo.",
       title: "YéYéGoGo — un compañero suave para caminar y trotar",
       desc: "Camina y trota a tu ritmo: cero culpa por velocidad, calorías o rachas. Un compañero acogedor, sin conexión, con 858 atuendos de más de 155 países, ciudades de cuento, recuerdos y un mapa del mundo por explorar.",
       navWorld: "Mundo", navModes: "Modos", navWardrobe: "Armario", navPrivacy: "Privacidad",
@@ -72,7 +74,7 @@
       modesTitle: "Cuatro formas de empezar, todas a tu ritmo",
       modesSub: "Cambia cuando quieras. Nada te ata.",
       freeTag: "Gratis para siempre", plusTag: "En YéYéGoGo+",
-      trial: "21 días gratis para probarlo todo", trialSub: "los cuatro modos, el Armario del compañero y todas las funciones del mundo, sin datos de pago.",
+      trial: "21 días con todo abierto", trialSub: "los cuatro modos, el Armario del compañero y todas las funciones del mundo, sin datos de pago.",
       wTitle: "Un armario global para tu compañero: 858 atuendos",
       wSub: "Viste a tu compañero con atuendos tradicionales de más de 155 países y culturas. Elige uno para cada caminata.",
       wNote: "…y cientos más, de todas las regiones del mundo.",
@@ -117,6 +119,7 @@
       fPrivacy: "Política de privacidad", fTerms: "Términos de uso", fSupport: "Soporte", rights: "Hecho con cariño para quienes caminan y trotan con calma."
     },
     fr: {
+      navPricing: "Tarifs", prTitle: "Des prix simples et doux", prSub: "Commence avec 21 jours où tout est inclus. L’essentiel reste gratuit pour toujours ; ajoute YéYéGoGo+ quand tu veux.", freeName: "Gratuit", freePrice: "0 $ US", freePer: "pour toujours", fb1: "Départ en douceur, Ma routine et Objectifs", fb2: "Parcours les 858 tenues et mets-les en favoris", bestValue: "Meilleure offre", yearName: "Annuel", yearPrice: "29,99 $ US", yearPer: "par an", yearTrial: "7 jours d’essai gratuit pour les nouveaux abonnés", yearSave: "Environ 2,50 $ US par mois, soit 58 % d’économie", monthName: "Mensuel", monthPrice: "5,99 $ US", monthPer: "par mois", monthNote: "Annule quand tu veux", plusIncl: "À ma façon, le port des tenues et toutes les fonctions du monde", lifetime: "Tu préfères payer une seule fois ? L’achat à vie coûte 59,99 $ US, ou 44,99 $ US au prix fondateur pendant les 90 premiers jours après le lancement.", priceNote: "Prix indiqués en dollars américains. Ton prix local s’affiche dans l’App Store ou Google Play avant ta confirmation. Les abonnements se renouvellent automatiquement, sauf annulation au moins 24 heures avant la fin de la période en cours.", faqTitle: "Questions fréquentes", q1: "Qu’est-ce qui est gratuit ?", a1: "Départ en douceur, Ma routine et Objectifs restent gratuits pour toujours, et tu peux parcourir les 858 tenues et les mettre en favoris.", q2: "Qu’apporte YéYéGoGo+ ?", a2: "À ma façon et le plan de la semaine, le port des tenues et les fonctions du monde qui vont avec : tampons de passeport, décors de villes, souvenirs, trésors, grands voyages et cartes postales.", q3: "Comment fonctionnent les 21 jours et l’essai gratuit ?", a3: "Tout le monde profite de 21 jours où tout est ouvert, sans coordonnées de paiement. Si tu choisis ensuite l’abonnement annuel, les nouveaux abonnés ont en plus 7 jours d’essai gratuit ; annule au moins 24 heures avant la fin et rien ne te sera débité.", q4: "Je peux annuler ?", a4: "Oui, à tout moment, dans les réglages de ton compte App Store ou Google Play. Tu gardes YéYéGoGo+ jusqu’à la fin de la période payée, et tout ce que tu as collecté reste à toi.",
       title: "YéYéGoGo — un compagnon tout doux pour marcher et courir",
       desc: "Marche et cours à ton rythme : zéro culpabilité de vitesse, de calories ou de série. Un compagnon chaleureux, hors ligne, avec 858 tenues de plus de 155 pays, des villes de conte, des souvenirs et une carte du monde à explorer.",
       navWorld: "Monde", navModes: "Modes", navWardrobe: "Garde-robe", navPrivacy: "Confidentialité",
@@ -127,7 +130,7 @@
       modesTitle: "Quatre façons de commencer, toutes à ton rythme",
       modesSub: "Change quand tu veux. Rien ne t’enferme.",
       freeTag: "Gratuit pour toujours", plusTag: "Dans YéYéGoGo+",
-      trial: "21 jours gratuits pour tout essayer", trialSub: "les quatre modes, la Garde-robe du copain et toutes les fonctions du monde, sans coordonnées de paiement.",
+      trial: "21 jours avec tout inclus", trialSub: "les quatre modes, la Garde-robe du copain et toutes les fonctions du monde, sans coordonnées de paiement.",
       wTitle: "Une garde-robe mondiale pour ton copain : 858 tenues",
       wSub: "Habille ton copain avec des tenues traditionnelles de plus de 155 pays et cultures. Choisis-en une pour chaque marche.",
       wNote: "…et des centaines d’autres, de toutes les régions du monde.",
@@ -172,6 +175,7 @@
       fPrivacy: "Politique de confidentialité", fTerms: "Conditions d’utilisation", fSupport: "Assistance", rights: "Fait avec soin pour les marcheurs et joggeurs tout en douceur."
     },
     ar: {
+      navPricing: "الأسعار", prTitle: "أسعار بسيطة ولطيفة", prSub: "ابدأ بـ٢١ يومًا وكل شيء متاح. تبقى الأساسيات مجانية إلى الأبد، وأضف ⁦YéYéGoGo+⁩ متى شئت.", freeName: "مجاني", freePrice: "⁦0 US$⁩", freePer: "إلى الأبد", fb1: "«بداية سهلة» و«روتيني» و«خطط بأهداف»", fb2: "تصفّح الأزياء الـ٨٥٨ كلها وأضفها إلى المفضّلة", bestValue: "الأفضل قيمةً", yearName: "سنوي", yearPrice: "⁦29.99 US$⁩", yearPer: "سنويًا", yearTrial: "تجربة مجانية لمدة ٧ أيام للمشتركين الجدد", yearSave: "نحو ⁦2.50 US$⁩ شهريًا — وفّر ٥٨٪", monthName: "شهري", monthPrice: "⁦5.99 US$⁩", monthPer: "شهريًا", monthNote: "ألغِ في أي وقت", plusIncl: "«صمّم خطتك» وارتداء الأزياء وكل ميزات العالم", lifetime: "تفضّل الدفع مرة واحدة؟ الشراء مدى الحياة بسعر ⁦59.99 US$⁩، أو ⁦44.99 US$⁩ بسعر التأسيس خلال أول ٩٠ يومًا بعد الإطلاق.", priceNote: "الأسعار المعروضة بالدولار الأمريكي. يظهر سعرك المحلي في ⁦App Store⁩ أو ⁦Google Play⁩ قبل التأكيد. تتجدد الاشتراكات تلقائيًا ما لم تُلغَ قبل ٢٤ ساعة على الأقل من نهاية الفترة الحالية.", faqTitle: "أسئلة شائعة", q1: "ما الذي يبقى مجانيًا؟", a1: "تبقى «بداية سهلة» و«روتيني» و«خطط بأهداف» مجانية إلى الأبد، ويمكنك تصفّح الأزياء الـ٨٥٨ كلها وإضافتها إلى المفضّلة.", q2: "ماذا يضيف ⁦YéYéGoGo+⁩؟", a2: "وضع «صمّم خطتك» والخطة الأسبوعية، وارتداء الأزياء، وميزات العالم المرتبطة بها: أختام جواز السفر ومشاهد المدن والتذكارات والكنوز والرحلات الكبرى والبطاقات البريدية.", q3: "كيف تعمل الأيام الـ٢١ والتجربة المجانية؟", a3: "يحصل الجميع على ٢١ يومًا وكل شيء متاح، دون الحاجة إلى بيانات دفع. وإذا اخترت بعدها الاشتراك السنوي، يحصل المشتركون الجدد أيضًا على تجربة مجانية لمدة ٧ أيام؛ ألغِ الاشتراك قبل ٢٤ ساعة على الأقل من نهايتها ولن يُخصم منك أي مبلغ.", q4: "هل يمكنني الإلغاء؟", a4: "نعم، في أي وقت من إعدادات حسابك في ⁦App Store⁩ أو ⁦Google Play⁩. يبقى ⁦YéYéGoGo+⁩ لديك حتى نهاية الفترة المدفوعة، وكل ما جمعته يبقى لك.",
       title: "YéYéGoGo — رفيق لطيف للمشي والهرولة",
       desc: "امشِ وهرول بوتيرتك — دون شعور بالذنب بسبب السرعة أو السعرات أو السلاسل. رفيق دافئ يعمل دون إنترنت مع ٨٥٨ إطلالة من أكثر من ١٥٥ بلدًا، ومدن من عالم الحكايات، وتذكارات، وخريطة عالم لتستكشفها.",
       navWorld: "العالم", navModes: "الأوضاع", navWardrobe: "الخزانة", navPrivacy: "الخصوصية",
@@ -182,7 +186,7 @@
       modesTitle: "أربع طرق للبدء — كلها بوتيرتك",
       modesSub: "بدّل متى شئت. لا شيء هنا يقيّدك.",
       freeTag: "مجاني للأبد", plusTag: "ضمن \u2066YéYéGoGo+\u2069",
-      trial: "٢١ يومًا مجانًا لتجربة كل شيء", trialSub: "الأوضاع الأربعة وخزانة الرفيق وكل ميزات العالم — دون الحاجة إلى بيانات دفع.",
+      trial: "٢١ يومًا وكل شيء متاح", trialSub: "الأوضاع الأربعة وخزانة الرفيق وكل ميزات العالم — دون الحاجة إلى بيانات دفع.",
       wTitle: "خزانة رفيق عالمية — ٨٥٨ إطلالة",
       wSub: "ألبِس رفيقك إطلالات تقليدية دافئة من أكثر من ١٥٥ بلدًا وثقافة. اختر واحدة لكل مشية.",
       wNote: "…والمئات غيرها من كل مناطق العالم.",

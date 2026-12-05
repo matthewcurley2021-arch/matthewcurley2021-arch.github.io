@@ -165,3 +165,24 @@ section.block{padding:64px 0}
   .promise-grid{grid-template-columns:1fr}
   .badge{min-width:0;flex:1 1 100%;justify-content:center}
 }
+
+/* pricing */
+.pricing{background:var(--cream-soft)}
+.price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:stretch}
+.price-card{position:relative;background:var(--white);border-radius:var(--radius);box-shadow:var(--shadow);padding:26px 22px;border:2px solid transparent;display:flex;flex-direction:column;gap:6px}
+.price-card.featured{border-color:var(--coral);background:linear-gradient(180deg,#fff,#fff1ec)}
+.price-card h3{font-size:1.35rem;margin:0}
+.price-card .price{margin:0;font-family:var(--font-head);font-size:2rem;font-weight:800;color:var(--plum)}
+.price-card .price small{font-family:var(--font-body);font-size:.95rem;font-weight:700;color:inherit;opacity:.75}
+.price-card ul{margin:8px 0 0;padding-inline-start:1.1em;font-size:.98rem}
+.price-card li{margin:4px 0}
+.price-card .badge{position:absolute;top:-14px;inset-inline-start:22px;background:var(--coral);color:#fff;font-weight:800;font-size:.8rem;padding:4px 14px;border-radius:999px}
+.price-trial{margin:0;font-weight:800;color:#c24545}
+.price-lifetime{text-align:center;max-width:46em;margin:26px auto 0;font-weight:700}
+.price-note{text-align:center;max-width:46em;margin:10px auto 0;font-size:.92rem;opacity:.85}
+.faq{max-width:46em;margin:34px auto 0}
+.faq h3{text-align:center;font-size:1.4rem}
+.faq details{background:var(--white);border-radius:16px;box-shadow:var(--shadow);padding:14px 20px;margin:10px 0}
+.faq summary{cursor:pointer;font-weight:800}
+.faq details p{margin:10px 0 0}
+@media (max-width:900px){.price-grid{grid-template-columns:1fr;max-width:30em;margin:0 auto}}
