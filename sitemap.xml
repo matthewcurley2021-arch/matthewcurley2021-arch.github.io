@@ -9,6 +9,7 @@
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yeyegogo.app/?lang=pt"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://yeyegogo.app/?lang=de"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://yeyegogo.app/?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yeyegogo.app/?lang=ja"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://yeyegogo.app/"/>
   </url>
   <url>
@@ -20,6 +21,7 @@
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yeyegogo.app/privacy/?lang=pt"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://yeyegogo.app/privacy/?lang=de"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://yeyegogo.app/privacy/?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yeyegogo.app/privacy/?lang=ja"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://yeyegogo.app/privacy/"/>
   </url>
   <url>
@@ -31,6 +33,7 @@
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yeyegogo.app/invite/?lang=pt"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://yeyegogo.app/invite/?lang=de"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://yeyegogo.app/invite/?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yeyegogo.app/invite/?lang=ja"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://yeyegogo.app/invite/"/>
   </url>
   <url>
@@ -42,6 +45,7 @@
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yeyegogo.app/terms/?lang=pt"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://yeyegogo.app/terms/?lang=de"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://yeyegogo.app/terms/?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yeyegogo.app/terms/?lang=ja"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://yeyegogo.app/terms/"/>
   </url>
 </urlset>

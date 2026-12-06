@@ -207,3 +207,8 @@ section.block{padding:64px 0}
 }
 
 .invite-reply{font-weight:800;color:var(--plum);margin:0 0 16px;font-size:1.05rem}
+/* Japanese: Hiragino on Apple, Noto Sans JP elsewhere (after the Latin face so YéYéGoGo stays round); phrase-aware line breaks. */
+html:lang(ja) body{font-family:"Nunito","Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","Noto Sans CJK JP",system-ui,sans-serif;line-height:1.75}
+html:lang(ja) h1,html:lang(ja) h2,html:lang(ja) h3,html:lang(ja) .brand{font-family:"Baloo 2","Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","Noto Sans CJK JP",system-ui,sans-serif;line-height:1.4;letter-spacing:0}
+html:lang(ja) *{line-break:strict;word-break:auto-phrase;overflow-wrap:break-word}
+html:lang(ja) em{font-style:normal}
